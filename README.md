@@ -1,14 +1,16 @@
-# Local Lecture AI
+# Lecture AI - Local Desktop Video Summarizer
 
-A local web app to transcribe and summarize long lectures using screenshots + audio transcript, with a browser UI to pick videos, track progress, and manage saved summaries.
+A local desktop app (tkinter) that extracts audio and screenshots from videos, transcribes speech with whisper.cpp, and builds summaries using local Ollama models.
 
-## Prerequisites
-1. **Python 3.10+**
-2. **FFmpeg** installed and available in your system `PATH`
-3. **Ollama** installed and running (`ollama pull qwen3-vl:8b` and `ollama pull qwen2.5-coder:14b`)
-4. **`whisper-cli`** and a Whisper model file (configured in `app.py` / `config.json`)
+## 1. Install Tools
+- Python 3.10+ with tkinter (python.org)
+- FFmpeg added to PATH (gyan.dev or winget install -e --id Gyan.FFmpeg)
+- Ollama running in the background (ollama.com)
+- whisper-cli.exe and its DLLs in the project folder (github.com/ggml-org/whisper.cpp/releases)
+- Whisper model in models/ggml-model.bin (such as LukeJacob2023/whisper-large-v3-turbo-ka-ct2-gguf on Hugging Face)
 
-## Setup & Run
-```bash
-pip install -r requirements.txt
-python app.py
+## 2. Install & Run
+- pip install -r requirements.txt
+- ollama pull qwen3-vl:8b
+- ollama pull qwen2.5-coder:14b
+- python desktop_app.py
