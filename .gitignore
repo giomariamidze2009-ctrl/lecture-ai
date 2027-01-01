@@ -1,4 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.py[cod]
 .venv/
 venv/
@@ -8,7 +8,6 @@ frames_10s/
 models/
 *.exe
 *.dll
-*.bin
 *.mp4
 *.mkv
 *.avi
@@ -16,10 +15,11 @@ models/
 *.webm
 *.wav
 *.txt
-!requirements.txt
 *.srt
 *.jsonl
 final_lesson_guide.md
 chunk_summaries.md
 config.json
 desktop_app.bak.py
+models/
+*.bin
